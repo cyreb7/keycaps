@@ -1,0 +1,74 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#fbfaf8, #0f1117);
+  --panel: light-dark(#efede8, #181b24);
+  --panel2: light-dark(#e4e1da, #222633);
+  --ink: light-dark(#17181c, #eceae6);
+  --mute: light-dark(#5c5d64, #a3a5ad);
+  --line: light-dark(#d6d3cc, #2f3341);
+  --band: light-dark(#2338c7, #1a2a96);
+  --bandink: #fff;
+  --acc: light-dark(#e5372a, #ff5a4a);
+  --s1: light-dark(#257de0, #338ced);
+  --s2: light-dark(#f47230, #e76624);
+  --s3: light-dark(#00b894, #00a888);
+  --s4: light-dark(#f2a600, #d28e05);
+  --s5: light-dark(#ee7fac, #e24d8b);
+  --s6: light-dark(#008a17, #0aac23);
+  --s7: light-dark(#6a4ce2, #9887ef);
+  --s8: light-dark(#ec4647, #eb6263);
+  --s0: light-dark(#8a8b92, #7b7e88);
+  --keyfill: light-dark(#ffffff, #1d2029);
+}
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+html {
+  scroll-padding-top: 64px;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    16px/1.55 Barlow,
+    system-ui,
+    sans-serif;
+  overflow-x: clip;
+}
+h1,
+h2,
+h3 {
+  font-family: 'Barlow Semi Condensed', Barlow, system-ui, sans-serif;
+  font-weight: 700;
+  line-height: 1.05;
+  margin: 0;
+}
+h1 {
+  font-size: clamp(32px, 4.4vw, 50px);
+}
+h2 {
+  font-size: clamp(24px, 2.6vw, 32px);
+}
+h3 {
+  font-size: 19px;
+}
+a {
+  color: inherit;
+}
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+:focus-visible {
+  outline: 3px solid var(--acc);
+  outline-offset: 2px;
+}

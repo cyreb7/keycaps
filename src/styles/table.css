@@ -1,0 +1,60 @@
+/* table */
+.scroll {
+  overflow-x: auto;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+th,
+td {
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  white-space: nowrap;
+}
+th {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--mute);
+  cursor: pointer;
+  user-select: none;
+  position: relative;
+}
+th[aria-sort] {
+  color: var(--ink);
+}
+th[aria-sort='ascending']::after {
+  content: ' ↑';
+}
+th[aria-sort='descending']::after {
+  content: ' ↓';
+}
+td.num,
+th.num {
+  text-align: right;
+}
+td.mk {
+  max-width: 210px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+td .nm2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.conf {
+  font-size: 13px;
+  padding: 2px 8px;
+  border-radius: 99px;
+  background: var(--panel2);
+}
+.conf.e {
+  background: transparent;
+  border: 1px dashed var(--mute);
+}

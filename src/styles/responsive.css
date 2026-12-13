@@ -1,0 +1,90 @@
+footer {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 max(4vw, 16px) 40px;
+  color: var(--mute);
+  font-size: 14px;
+}
+@media (max-width: 980px) {
+  .app {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  aside {
+    position: static;
+    max-height: none;
+  }
+  ul.list {
+    max-height: 320px;
+  }
+}
+@media (max-width: 600px) {
+  .hrow {
+    grid-template-columns: 92px minmax(0, 1fr);
+    gap: 8px;
+  }
+  .hrow .v {
+    display: none;
+  }
+  .axis {
+    margin-left: 100px;
+    margin-right: 12px;
+  }
+  .gridl {
+    left: 100px;
+    right: 12px;
+  }
+  .hts {
+    padding: 12px;
+  }
+  .grid.dishg {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+  }
+  .dish .cap {
+    font-size: 13px;
+  }
+  .dish .sec {
+    grid-template-columns: 1fr;
+  }
+  .hrow .n {
+    font-size: 14px;
+  }
+  .band .stat b {
+    font-size: 32px;
+  }
+  table {
+    font-size: 13px;
+  }
+  .stack thead {
+    display: none;
+  }
+  .stack tr {
+    display: grid;
+    padding-block: 10px;
+    border-bottom: 1px solid var(--line);
+  }
+  .stack td {
+    display: flow-root;
+    border: 0;
+    padding: 3px 0;
+    padding-inline-start: 8em;
+    text-align: start;
+    white-space: normal;
+  }
+  .stack td::before {
+    content: attr(data-l);
+    float: inline-start;
+    width: 7.5em;
+    margin-inline-start: -8em;
+    color: var(--mute);
+  }
+  .stack td:empty {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

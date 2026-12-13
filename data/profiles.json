@@ -1,0 +1,2475 @@
+[
+  {
+    "id": "cherry",
+    "name": "Cherry",
+    "aliases": [
+      "GMK",
+      "Cherry profile",
+      "GMK CYL"
+    ],
+    "maker": "Cherry (original); GMK (Germany) is the reference modern producer",
+    "year": 1984,
+    "popularity": 1,
+    "sculpt": "sculpted",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R1": 9.5,
+      "R2": 7.7,
+      "R3": 7.1,
+      "R4": 8.5
+    },
+    "rowAngles": {
+      "R1": -6,
+      "R2": -1,
+      "R3": 3,
+      "R4": 10
+    },
+    "topWidth": 12.5,
+    "topDepth": 14.0,
+    "bottomWidth": 18.1,
+    "bottomDepth": 18.1,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "ABS doubleshot (GMK)",
+      "PBT dye-sub",
+      "PBT doubleshot"
+    ],
+    "description": "The enthusiast default. Short sculpted cylindrical profile (Cherry rows E/D/C/B) with a low, flat-feeling typing plane; GMK ABS doubleshot sets define the look.",
+    "sources": [
+      "https://keycaps.info/",
+      "https://en.akkogear.com/wp-content/uploads/2021/01/akko-keycap-set-profile.jpg",
+      "https://deskthority.net/wiki/Keycap_profile",
+      "https://mechanicalkeyboard.net/keycap-profiles-explained/",
+      "https://keebsforall.com/blogs/mechanical-keyboards-101/keycap-profiles-explained-cherry-sa-oem-dsa"
+    ],
+    "confidence": "community-measured",
+    "notes": "Heights are a blend of keycaps.info silhouette (9.2/7.4/6.8/8.2) and Akko's Cherry chart (9.81/7.85/7.22/8.59), measured at the tallest edge. The 9.4mm figure quoted in guides is the top row. Row angles are estimates (derived by analogy with SP DCS). Cherry rows E=R1 (F + number), D=R2, C=R3, B=R4 (also the spacebar row)."
+  },
+  {
+    "id": "cherry-akko",
+    "name": "Akko Cherry",
+    "aliases": [
+      "Akko Cherry profile"
+    ],
+    "maker": "Akko",
+    "year": 2019,
+    "popularity": 2,
+    "sculpt": "sculpted",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R1": 9.81,
+      "R2": 7.85,
+      "R3": 7.22,
+      "R4": 8.59
+    },
+    "rowAngles": null,
+    "topWidth": 12.5,
+    "topDepth": 14.0,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT dye-sub",
+      "PBT doubleshot"
+    ],
+    "description": "Akko's Cherry-profile clone; the vendor publishes per-row heights.",
+    "sources": [
+      "https://en.akkogear.com/wp-content/uploads/2021/01/akko-keycap-set-profile.jpg",
+      "https://akkogear.eu/pages/akko-keycaps-profile-comparison"
+    ],
+    "confidence": "measured/official",
+    "notes": "Akko official chart heights (tallest edge). Akko labels rows the same as Cherry (R1 top)."
+  },
+  {
+    "id": "cherry-pbtfans",
+    "name": "PBTfans Cherry",
+    "aliases": [],
+    "maker": "PBTfans / KBDfans",
+    "year": 2019,
+    "popularity": 2,
+    "sculpt": "sculpted",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R1": 9.6,
+      "R2": 7.8,
+      "R3": 7.2,
+      "R4": 8.6
+    },
+    "rowAngles": null,
+    "topWidth": 12.5,
+    "topDepth": 14.0,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT doubleshot",
+      "PBT dye-sub"
+    ],
+    "description": "PBTfans' Cherry-profile clone (thick PBT doubleshot). Tuned to match GMK rows; often a touch taller than GMK.",
+    "sources": [
+      "https://deskthority.net/wiki/Keycap_profile",
+      "https://en.akkogear.com/wp-content/uploads/2021/01/akko-keycap-set-profile.jpg",
+      "https://keycaps.info/"
+    ],
+    "confidence": "estimated",
+    "notes": "Clone of Cherry profile. Heights assumed to match the generic Cherry entry within about \u00b10.3mm, and were not measured for this vendor."
+  },
+  {
+    "id": "cherry-epbt",
+    "name": "ePBT Cherry",
+    "aliases": [],
+    "maker": "ePBT (Taiwan)",
+    "year": 2017,
+    "popularity": 2,
+    "sculpt": "sculpted",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R1": 9.6,
+      "R2": 7.8,
+      "R3": 7.2,
+      "R4": 8.6
+    },
+    "rowAngles": null,
+    "topWidth": 12.5,
+    "topDepth": 14.0,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT dye-sub",
+      "PBT doubleshot"
+    ],
+    "description": "ePBT's Cherry-profile mold, used for many dye-sub group buys. Slightly different sculpt and texture from GMK.",
+    "sources": [
+      "https://deskthority.net/wiki/Keycap_profile",
+      "https://en.akkogear.com/wp-content/uploads/2021/01/akko-keycap-set-profile.jpg",
+      "https://keycaps.info/"
+    ],
+    "confidence": "estimated",
+    "notes": "Clone of Cherry profile. Heights assumed to match the generic Cherry entry within about \u00b10.3mm, and were not measured for this vendor."
+  },
+  {
+    "id": "cherry-jtk",
+    "name": "JTK Cherry",
+    "aliases": [],
+    "maker": "JTK (China)",
+    "year": 2016,
+    "popularity": 3,
+    "sculpt": "sculpted",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R1": 9.6,
+      "R2": 7.8,
+      "R3": 7.2,
+      "R4": 8.6
+    },
+    "rowAngles": null,
+    "topWidth": 12.5,
+    "topDepth": 14.0,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "ABS doubleshot"
+    ],
+    "description": "JTK's Cherry-profile ABS doubleshot. Used for budget GMK-alternative group buys. Thicker walls than GMK.",
+    "sources": [
+      "https://deskthority.net/wiki/Keycap_profile",
+      "https://en.akkogear.com/wp-content/uploads/2021/01/akko-keycap-set-profile.jpg",
+      "https://keycaps.info/"
+    ],
+    "confidence": "estimated",
+    "notes": "Clone of Cherry profile. Heights assumed to match the generic Cherry entry within about \u00b10.3mm, and were not measured for this vendor."
+  },
+  {
+    "id": "cherry-crp",
+    "name": "CRP Cherry",
+    "aliases": [],
+    "maker": "CRP (China)",
+    "year": 2020,
+    "popularity": 3,
+    "sculpt": "sculpted",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R1": 9.6,
+      "R2": 7.8,
+      "R3": 7.2,
+      "R4": 8.6
+    },
+    "rowAngles": null,
+    "topWidth": 12.5,
+    "topDepth": 14.0,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT doubleshot",
+      "ABS doubleshot"
+    ],
+    "description": "CRP's Cherry-profile clone, known for sharp doubleshot legends. Sold through Chinese group buys and AliExpress.",
+    "sources": [
+      "https://deskthority.net/wiki/Keycap_profile",
+      "https://en.akkogear.com/wp-content/uploads/2021/01/akko-keycap-set-profile.jpg",
+      "https://keycaps.info/"
+    ],
+    "confidence": "estimated",
+    "notes": "Clone of Cherry profile. Heights assumed to match the generic Cherry entry within about \u00b10.3mm, and were not measured for this vendor."
+  },
+  {
+    "id": "cherry-keychron",
+    "name": "Keychron Cherry",
+    "aliases": [],
+    "maker": "Keychron",
+    "year": 2021,
+    "popularity": 2,
+    "sculpt": "sculpted",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R1": 9.6,
+      "R2": 7.8,
+      "R3": 7.2,
+      "R4": 8.6
+    },
+    "rowAngles": null,
+    "topWidth": 12.5,
+    "topDepth": 14.0,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT doubleshot",
+      "PBT dye-sub"
+    ],
+    "description": "Keychron's Cherry-profile sets (stock on Lemokey L-series).",
+    "sources": [
+      "https://deskthority.net/wiki/Keycap_profile",
+      "https://en.akkogear.com/wp-content/uploads/2021/01/akko-keycap-set-profile.jpg",
+      "https://keycaps.info/"
+    ],
+    "confidence": "estimated",
+    "notes": "Clone of Cherry profile. Heights assumed to match the generic Cherry entry within about \u00b10.3mm, and were not measured for this vendor."
+  },
+  {
+    "id": "cherry-gmk-original",
+    "name": "Cherry (original G80 doubleshot)",
+    "aliases": [],
+    "maker": "Cherry GmbH",
+    "year": 1984,
+    "popularity": 3,
+    "sculpt": "sculpted",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R1": 9.6,
+      "R2": 7.8,
+      "R3": 7.2,
+      "R4": 8.6
+    },
+    "rowAngles": null,
+    "topWidth": 12.5,
+    "topDepth": 14.0,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "ABS doubleshot",
+      "PBT dye-sub"
+    ],
+    "description": "The original Cherry G80/G81 keycaps (rows E/D/C/B, older boards row A for space). They are the base all modern 'Cherry profile' caps copy.",
+    "sources": [
+      "https://deskthority.net/wiki/Keycap_profile",
+      "https://en.akkogear.com/wp-content/uploads/2021/01/akko-keycap-set-profile.jpg",
+      "https://keycaps.info/"
+    ],
+    "confidence": "estimated",
+    "notes": "Clone of Cherry profile. Heights assumed to match the generic Cherry entry within about \u00b10.3mm, and were not measured for this vendor."
+  },
+  {
+    "id": "dcx",
+    "name": "DCX",
+    "aliases": [
+      "Drop DCX",
+      "SP DCX"
+    ],
+    "maker": "Signature Plastics x Drop",
+    "year": 2022,
+    "popularity": 2,
+    "sculpt": "sculpted",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R1": 9.7,
+      "R2": 7.8,
+      "R3": 7.3,
+      "R4": 8.65,
+      "R5": 8.6
+    },
+    "rowAngles": null,
+    "topWidth": 12.0,
+    "topDepth": 14.1,
+    "bottomWidth": 18.16,
+    "bottomDepth": 18.16,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "ABS doubleshot"
+    ],
+    "description": "Drop and SP's Cherry-height profile, a modernized DCS meant as a GMK alternative. Cylindrical tops, low sculpt.",
+    "sources": [
+      "https://keycaps.info/"
+    ],
+    "confidence": "community-measured",
+    "notes": "Heights from keycaps.info silhouettes (10px/mm scale). R5 = spacebar row."
+  },
+  {
+    "id": "sa",
+    "name": "SA",
+    "aliases": [
+      "Spherical All",
+      "SP SA"
+    ],
+    "maker": "Signature Plastics (Comptec-era design)",
+    "year": 1980,
+    "popularity": 1,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 1.0,
+    "rows": {
+      "R1": 16.4,
+      "R2": 13.8,
+      "R3": 12.5,
+      "R4": 14.0
+    },
+    "rowAngles": {
+      "R1": -13,
+      "R2": -7,
+      "R3": 0,
+      "R4": 7
+    },
+    "topWidth": 12.7,
+    "topDepth": 12.7,
+    "bottomWidth": 18.42,
+    "bottomDepth": 18.42,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "ABS doubleshot",
+      "PBT (SA-P)"
+    ],
+    "description": "Tall, retro, heavily sculpted profile with a deep spherical dish and a fully rounded top. High-profile 'typewriter' feel and loud, hollow sound.",
+    "sources": [
+      "https://cdn.shopify.com/s/files/1/0793/6996/1750/files/SAFamily.pdf",
+      "https://spkeyboards.com/blogs/product-guides/keycap-family-specs",
+      "https://keycaps.info/",
+      "https://keebsforall.com/blogs/mechanical-keyboards-101/keycap-profiles-explained-cherry-sa-oem-dsa"
+    ],
+    "confidence": "measured/official",
+    "notes": "Angles, 0.500in top, 0.725in bottom and R3 = 0.462in (11.73mm, measured to the dish) are official SP figures. Per-row edge heights come from keycaps.info silhouettes. The commonly quoted 16.5mm is the R1 back edge. SP rows: 1=number/function, 2, 3 (home, also spacebar), 4 (bottom), which matches this convention."
+  },
+  {
+    "id": "sa-p",
+    "name": "SA-P",
+    "aliases": [
+      "SA PBT",
+      "SP SA PBT"
+    ],
+    "maker": "Signature Plastics",
+    "year": 2021,
+    "popularity": 2,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.9,
+    "rows": {
+      "R1": 16.4,
+      "R2": 13.8,
+      "R3": 12.5,
+      "R4": 14.0
+    },
+    "rowAngles": {
+      "R1": -13,
+      "R2": -7,
+      "R3": 0,
+      "R4": 7
+    },
+    "topWidth": 12.7,
+    "topDepth": 12.7,
+    "bottomWidth": 18.42,
+    "bottomDepth": 18.42,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT doubleshot"
+    ],
+    "description": "SP's PBT doubleshot version of SA. Same geometry, thicker walls (about 1.7mm), slightly shallower sculpt, flat spacebars.",
+    "sources": [
+      "https://pacificdebates.substack.com/p/all-the-keycap-profiles-compared",
+      "https://spkeyboards.com/blogs/product-guides/keycap-family-specs"
+    ],
+    "confidence": "estimated",
+    "notes": "Geometry assumed equal to SA. One reviewer calls it 'still barely the tallest'."
+  },
+  {
+    "id": "dsa",
+    "name": "DSA",
+    "aliases": [
+      "SP DSA"
+    ],
+    "maker": "Signature Plastics",
+    "year": 1990,
+    "popularity": 1,
+    "sculpt": "uniform",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.8,
+    "rows": {
+      "R1": 7.39,
+      "R2": 7.39,
+      "R3": 7.39,
+      "R4": 7.39
+    },
+    "rowAngles": {
+      "R1": 0,
+      "R2": 0,
+      "R3": 0,
+      "R4": 0
+    },
+    "topWidth": 12.7,
+    "topDepth": 12.7,
+    "bottomWidth": 18.42,
+    "bottomDepth": 18.42,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT dye-sub",
+      "ABS doubleshot"
+    ],
+    "description": "Low, uniform spherical profile. Every key is the same (row 3), so it suits ortholinear and custom layouts.",
+    "sources": [
+      "https://cdn.shopify.com/s/files/1/0793/6996/1750/files/DSAFamily.pdf",
+      "https://spkeyboards.com/blogs/product-guides/keycap-family-specs",
+      "https://keycaps.info/"
+    ],
+    "confidence": "measured/official",
+    "notes": "0.291in (7.39mm) official height, 0\u00b0 tilt, 0.500in top, 0.725in base. All rows are SP row 3."
+  },
+  {
+    "id": "dcs",
+    "name": "DCS",
+    "aliases": [
+      "SP DCS"
+    ],
+    "maker": "Signature Plastics",
+    "year": 1990,
+    "popularity": 2,
+    "sculpt": "sculpted",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R0": 10.3,
+      "R1": 10.0,
+      "R2": 8.3,
+      "R3": 7.9,
+      "R4": 9.0
+    },
+    "rowAngles": {
+      "R0": -6,
+      "R1": -1,
+      "R2": 3,
+      "R3": 7,
+      "R4": 16
+    },
+    "topWidth": 11.94,
+    "topDepth": 14.15,
+    "bottomWidth": 18.16,
+    "bottomDepth": 18.16,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "ABS doubleshot",
+      "PBT dye-sub"
+    ],
+    "description": "SP's Cherry-like medium sculpted cylindrical profile. The bottom row is angled more steeply than Cherry row B.",
+    "sources": [
+      "https://cdn.shopify.com/s/files/1/0793/6996/1750/files/DCSFamily.pdf",
+      "https://spkeyboards.com/blogs/product-guides/keycap-family-specs",
+      "https://deskthority.net/wiki/Keycap_profile"
+    ],
+    "confidence": "estimated",
+    "notes": "Angles and top/bottom sizes (0.470x0.557in top, 0.715in base) are official. The only official height is 0.248in (6.30mm) at the lowest dish point. Edge heights per row are estimates. Converted from SP DCS numbering: DCS row 5 (function) -> R0, DCS 1..4 -> R1..R4. The spacebar uses row 4."
+  },
+  {
+    "id": "dss",
+    "name": "DSS",
+    "aliases": [
+      "SP DSS"
+    ],
+    "maker": "Signature Plastics",
+    "year": 2010,
+    "popularity": 3,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.8,
+    "rows": {
+      "R1": 9.9,
+      "R2": 8.0,
+      "R3": 8.0,
+      "R4": 9.4
+    },
+    "rowAngles": {
+      "R1": -1,
+      "R2": 3,
+      "R3": 8,
+      "R4": 16
+    },
+    "topWidth": 12.7,
+    "topDepth": 12.7,
+    "bottomWidth": 18.42,
+    "bottomDepth": 18.42,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "ABS doubleshot"
+    ],
+    "description": "Sculpted DSA: medium-height, spherical tops with DCS-like row angles.",
+    "sources": [
+      "https://cdn.shopify.com/s/files/1/0793/6996/1750/files/DSS_Family_Updated.pdf",
+      "https://spkeyboards.com/blogs/product-guides/keycap-family-specs",
+      "https://keycaps.info/"
+    ],
+    "confidence": "community-measured",
+    "notes": "Angles and 0.285in (7.24mm) minimum height are official. Row edge heights come from keycaps.info silhouettes. The spacebar uses row 3 at 8\u00b0."
+  },
+  {
+    "id": "g20",
+    "name": "G20",
+    "aliases": [
+      "SP G20"
+    ],
+    "maker": "Signature Plastics",
+    "year": 2015,
+    "popularity": 2,
+    "sculpt": "uniform",
+    "dish": "flat",
+    "topShape": "rounded-square",
+    "dishDepth": 0.0,
+    "rows": {
+      "R1": 7.37,
+      "R2": 7.37,
+      "R3": 7.37,
+      "R4": 7.37
+    },
+    "rowAngles": {
+      "R1": 3,
+      "R2": 3,
+      "R3": 3,
+      "R4": 3
+    },
+    "topWidth": 12.95,
+    "topDepth": 12.95,
+    "bottomWidth": 18.16,
+    "bottomDepth": 18.16,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT dye-sub"
+    ],
+    "description": "Flat-topped, uniform, medium-low profile with a slight 3\u00b0 tilt and a wide top. Popular for ortholinear and dye-sub novelty sets.",
+    "sources": [
+      "https://cdn.shopify.com/s/files/1/0793/6996/1750/files/G20_Family.pdf",
+      "https://spkeyboards.com/blogs/product-guides/keycap-family-specs"
+    ],
+    "confidence": "measured/official",
+    "notes": "0.290in (7.37mm) height, 3\u00b0 all rows, 0.510in top, 0.715in base (official). All keys are SP row 2."
+  },
+  {
+    "id": "f10",
+    "name": "F10 Flat",
+    "aliases": [
+      "SP Flat key"
+    ],
+    "maker": "Signature Plastics",
+    "year": 2024,
+    "popularity": 3,
+    "sculpt": "uniform",
+    "dish": "flat",
+    "topShape": "rounded-square",
+    "dishDepth": 0.0,
+    "rows": {
+      "R1": 7.4,
+      "R2": 7.4,
+      "R3": 7.4,
+      "R4": 7.4
+    },
+    "rowAngles": {
+      "R1": 0,
+      "R2": 0,
+      "R3": 0,
+      "R4": 0
+    },
+    "topWidth": 13.0,
+    "topDepth": 13.0,
+    "bottomWidth": 18.16,
+    "bottomDepth": 18.16,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT dye-sub"
+    ],
+    "description": "SP's newest flat, non-sculpted medium profile.",
+    "sources": [
+      "https://spkeyboards.com/blogs/product-guides/keycap-family-specs",
+      "https://cdn.shopify.com/s/files/1/0793/6996/1750/files/F10_Flat_Key.pdf"
+    ],
+    "confidence": "estimated",
+    "notes": "Height assumed similar to G20 (SP lists it as 'medium')."
+  },
+  {
+    "id": "mt3",
+    "name": "MT3",
+    "aliases": [
+      "Matt3o MT3"
+    ],
+    "maker": "Matt3o, produced by Drop (Massdrop)",
+    "year": 2017,
+    "popularity": 1,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 1.6,
+    "rows": {
+      "R0": 15.9,
+      "R1": 14.2,
+      "R2": 11.2,
+      "R3": 11.3,
+      "R4": 12.6,
+      "R5": 10.9
+    },
+    "rowAngles": null,
+    "topWidth": 13.0,
+    "topDepth": 13.0,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "ABS doubleshot",
+      "PBT dye-sub"
+    ],
+    "description": "Tall, heavily sculpted profile inspired by IBM beam spring caps. Very deep spherical dish that cups the finger; distinctive retro look and sound.",
+    "sources": [
+      "https://deskthority.net/wiki/MT3_Profile",
+      "https://drop.com/buy/drop-matt3o-mt3-dev-tty-keycap-set",
+      "https://keycaps.info/",
+      "https://pacificdebates.substack.com/p/all-the-keycap-profiles-compared"
+    ],
+    "confidence": "community-measured",
+    "notes": "Heights from keycaps.info silhouettes. R0 = dedicated function row, R5 = spacebar/modifier row. The deepest dish of the mainstream profiles; dish depth is an estimate."
+  },
+  {
+    "id": "kat",
+    "name": "KAT",
+    "aliases": [
+      "Keyreative KAT",
+      "KAT profile"
+    ],
+    "maker": "Keyreative",
+    "year": 2019,
+    "popularity": 1,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 1.0,
+    "rows": {
+      "R0": 13.3,
+      "R1": 11.4,
+      "R2": 10.4,
+      "R3": 8.8,
+      "R4": 10.5,
+      "R5": 10.5
+    },
+    "rowAngles": null,
+    "topWidth": 12.5,
+    "topDepth": 12.5,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT dye-sub",
+      "PBT doubleshot"
+    ],
+    "description": "Medium-high sculpted spherical profile, like a shorter, smoother SA. Used for many PBT dye-sub sets and on HHKB Studio.",
+    "sources": [
+      "https://keycaps.info/",
+      "https://deskthority.net/wiki/Keycap_profile",
+      "https://green-keys.info/en/difference-between-the-kat-profile-adopted-by-hhkb-studio-keycaps-and-the-hhkb-original-profile/",
+      "https://store.angrymiao.com/blogs/insider-stories/keycap-profiles-explained"
+    ],
+    "confidence": "community-measured",
+    "notes": "keycaps.info silhouette heights. Commonly quoted at 13.5mm (top row). Native KAT numbering is reversed (5=function, 4=number ... 1=bottom) and was converted here: R0=function, R1=number, R4=bottom."
+  },
+  {
+    "id": "kam",
+    "name": "KAM",
+    "aliases": [
+      "Keyreative KAM"
+    ],
+    "maker": "Keyreative",
+    "year": 2019,
+    "popularity": 1,
+    "sculpt": "uniform",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.8,
+    "rows": {
+      "R1": 9.1,
+      "R2": 9.1,
+      "R3": 9.1,
+      "R4": 9.1
+    },
+    "rowAngles": {
+      "R1": 0,
+      "R2": 0,
+      "R3": 0,
+      "R4": 0
+    },
+    "topWidth": 12.4,
+    "topDepth": 12.4,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT dye-sub"
+    ],
+    "description": "Uniform counterpart to KAT: XDA-like height with a smaller top surface and spherical dish.",
+    "sources": [
+      "https://keycaps.info/",
+      "https://mechanicalkeyboard.net/keycap-profiles-explained/",
+      "https://fantechworld.com/blogs/fantech-tips/keycap-profiles-differences"
+    ],
+    "confidence": "community-measured",
+    "notes": "keycaps.info shows 9.08mm. Guides say 9.1mm; one source's 19.05mm is an error."
+  },
+  {
+    "id": "mda",
+    "name": "MDA",
+    "aliases": [
+      "MG",
+      "MITO",
+      "MDA Big Bang"
+    ],
+    "maker": "Chinese OEMs (popularized by Big Bang / Akko / PBTfans)",
+    "year": 2018,
+    "popularity": 1,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.9,
+    "rows": {
+      "R1": 12.0,
+      "R2": 9.2,
+      "R3": 8.7,
+      "R4": 9.6,
+      "R5": 9.0
+    },
+    "rowAngles": null,
+    "topWidth": 13.5,
+    "topDepth": 13.5,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT dye-sub"
+    ],
+    "description": "Medium-height sculpted spherical profile between Cherry and SA in height, with a large flattish top. A budget favorite.",
+    "sources": [
+      "https://keycaps.info/",
+      "https://store.angrymiao.com/blogs/insider-stories/keycap-profiles-explained",
+      "https://mechanicalkeyboard.net/keycap-profiles-explained/",
+      "https://drop.com/talk/122308/keycap-profiles"
+    ],
+    "confidence": "community-measured",
+    "notes": "R2-R5 from keycaps.info silhouettes. R1 adjusted to about 12mm (Angry Miao) because the keycaps.info R1 silhouette reads 14.3mm and looks suspicious. Native MDA rows: 1 or 0 function, 1 number, 2,3,4; convex 5 space. The name 'MG' is sometimes used for this shape."
+  },
+  {
+    "id": "moa",
+    "name": "MOA",
+    "aliases": [
+      "MOA profile"
+    ],
+    "maker": "Chinese OEMs (Akko, Domikey, Epomaker and others)",
+    "year": 2020,
+    "popularity": 1,
+    "sculpt": "uniform",
+    "dish": "spherical",
+    "topShape": "circular",
+    "dishDepth": 1.0,
+    "rows": {
+      "R1": 9.8,
+      "R2": 9.8,
+      "R3": 9.8,
+      "R4": 9.8
+    },
+    "rowAngles": {
+      "R1": 0,
+      "R2": 0,
+      "R3": 0,
+      "R4": 0
+    },
+    "topWidth": 14.5,
+    "topDepth": 14.5,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT dye-sub"
+    ],
+    "description": "Uniform, rounded 'cute' profile with near-circular, bubbly tops and a spherical dish. Taller than XDA.",
+    "sources": [
+      "https://keysfusion.com/blog/keycap-guides/moa-profile-keycaps-guide/",
+      "https://en.akkogear.com/blog-ultimate-guide-to-keycap-profiles",
+      "https://protesilaos.com/keeb/2024-10-13-final-thoughts-moa-spherical-tops/"
+    ],
+    "confidence": "community-measured",
+    "notes": "9.8mm across all rows per several guides. Top dimensions estimated. Some vendor pages say '40mm', which is an error."
+  },
+  {
+    "id": "xda",
+    "name": "XDA",
+    "aliases": [],
+    "maker": "Unknown Chinese OEM (popularized by Drop/Massdrop sets)",
+    "year": 2016,
+    "popularity": 1,
+    "sculpt": "uniform",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R1": 9.1,
+      "R2": 9.1,
+      "R3": 9.1,
+      "R4": 9.1
+    },
+    "rowAngles": {
+      "R1": 0,
+      "R2": 0,
+      "R3": 0,
+      "R4": 0
+    },
+    "topWidth": 14.5,
+    "topDepth": 14.5,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT dye-sub"
+    ],
+    "description": "Uniform, low-medium spherical profile with a very wide, shallow top surface. Popular for ortho and novelty dye-sub sets.",
+    "sources": [
+      "https://keycaps.info/",
+      "https://mechanicalkeyboard.net/keycap-profiles-explained/",
+      "https://store.angrymiao.com/blogs/insider-stories/keycap-profiles-explained",
+      "https://fantechworld.com/blogs/fantech-tips/keycap-profiles-differences"
+    ],
+    "confidence": "community-measured",
+    "notes": "Sources give 9.1-9.56mm; keycaps.info's silhouette gives 8.69mm. Top width estimated (keycaps.info about 14.1mm)."
+  },
+  {
+    "id": "asa",
+    "name": "ASA",
+    "aliases": [
+      "Akko ASA"
+    ],
+    "maker": "Akko",
+    "year": 2021,
+    "popularity": 1,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.8,
+    "rows": {
+      "R1": 11.9,
+      "R2": 10.35,
+      "R3": 9.65,
+      "R4": 10.65
+    },
+    "rowAngles": null,
+    "topWidth": 13.0,
+    "topDepth": 13.0,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT doubleshot",
+      "PBT dye-sub"
+    ],
+    "description": "Akko's 'SA-lite': SA-style spherical sculpt at roughly OEM height, relatively flat with shallow sculpting.",
+    "sources": [
+      "https://en.akkogear.com/wp-content/uploads/2021/01/akko-keycap-set-profile.jpg",
+      "https://akkogear.eu/pages/akko-keycaps-profile-comparison",
+      "https://en.akkogear.com/blog-ultimate-guide-to-keycap-profiles",
+      "https://techpowerup.com/review/akko-black-pink-3098-asa/3.html"
+    ],
+    "confidence": "measured/official",
+    "notes": "From Akko's official chart (front/back edge pairs R1 11.81/11.9, R2 10.03/10.35, R3 8.97/9.65, R4 9.19/10.65); the taller edge is used. Akko labels ASA rows reversed (R4 top, R1 bottom), converted here."
+  },
+  {
+    "id": "osa-akko",
+    "name": "Akko OSA",
+    "aliases": [
+      "OSA (Akko)"
+    ],
+    "maker": "Akko",
+    "year": 2022,
+    "popularity": 2,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.7,
+    "rows": {
+      "R0": 14.4,
+      "R1": 12.1,
+      "R2": 10.9,
+      "R3": 10.7,
+      "R4": 11.4
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT doubleshot"
+    ],
+    "description": "Akko's OEM-height spherical-angled profile, taller than its OEM, with a pronounced F row.",
+    "sources": [
+      "https://en.akkogear.com/wp-content/uploads/2021/01/akko-keycap-set-profile.jpg",
+      "https://akkogear.eu/pages/akko-keycaps-profile-comparison"
+    ],
+    "confidence": "measured/official",
+    "notes": "Akko chart: F row 14.4/13, number 12.1/10.7, QWERTY 10.9/10.4, home 9.5/10.7, bottom and space 9.5/11.4 (back/front edges). The tallest edge is used."
+  },
+  {
+    "id": "jda",
+    "name": "JDA",
+    "aliases": [
+      "Akko JDA"
+    ],
+    "maker": "Akko",
+    "year": 2021,
+    "popularity": 3,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R1": 11.13,
+      "R2": 8.97,
+      "R3": 8.52,
+      "R4": 8.52,
+      "R5": 9.39
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT dye-sub"
+    ],
+    "description": "Akko's low, gently sculpted spherical profile, between Cherry and OEM height.",
+    "sources": [
+      "https://en.akkogear.com/wp-content/uploads/2021/01/akko-keycap-set-profile.jpg",
+      "https://akkogear.eu/pages/akko-keycaps-profile-comparison",
+      "https://en.akkogear.com/blog-ultimate-guide-to-keycap-profiles"
+    ],
+    "confidence": "measured/official",
+    "notes": "Akko chart edge pairs 11.13/9.76, 8.97/8.43, 7.39/8.52, 7.53/9.39; the taller edge is used. Rows converted from Akko's reversed numbering."
+  },
+  {
+    "id": "sal",
+    "name": "SAL",
+    "aliases": [
+      "Akko SAL",
+      "SA-Low"
+    ],
+    "maker": "Akko",
+    "year": 2021,
+    "popularity": 3,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.9,
+    "rows": {
+      "R1": 12.5,
+      "R2": 10.5,
+      "R3": 9.5,
+      "R4": 10.5
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT dye-sub",
+      "ABS doubleshot"
+    ],
+    "description": "Akko's lowered SA: SA-like spherical sculpt cut down toward OEM height.",
+    "sources": [
+      "https://en.akkogear.com/blog-ultimate-guide-to-keycap-profiles"
+    ],
+    "confidence": "estimated",
+    "notes": "Akko lists four row heights but publishes no numbers in text. Heights are estimates."
+  },
+  {
+    "id": "osa-keychron",
+    "name": "Keychron OSA",
+    "aliases": [
+      "OSA",
+      "OEM Spherical Angle"
+    ],
+    "maker": "Keychron",
+    "year": 2022,
+    "popularity": 1,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.7,
+    "rows": {
+      "R1": 11.6,
+      "R2": 9.6,
+      "R3": 9.1,
+      "R4": 10.3
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT doubleshot",
+      "PBT dye-sub"
+    ],
+    "description": "Keychron's 'OEM height, SA shape' profile used on K Pro/Q/V Max. Spherical tops with sharpish edges.",
+    "sources": [
+      "https://help-center.keychron.com/en-us/article/12707932580375-what-is-the-height-of-the-keycap-profile-used-for-the-keychron-keyboar",
+      "https://pacificdebates.substack.com/p/all-the-keycap-profiles-compared",
+      "https://www.keychron.com/products/double-shot-pbt-osa-full-set-keycap-set"
+    ],
+    "confidence": "estimated",
+    "notes": "Keychron publishes a silhouette chart (OEM vs SA vs OSA) with OSA matching OEM row heights, but no numbers. Values are scaled from the OEM entry. Keychron's chart shows the F row as flat-topped."
+  },
+  {
+    "id": "ksa",
+    "name": "KSA",
+    "aliases": [
+      "Keychron KSA"
+    ],
+    "maker": "Keychron",
+    "year": 2023,
+    "popularity": 2,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.9,
+    "rows": {
+      "R1": 14.5,
+      "R2": 12.2,
+      "R3": 11.2,
+      "R4": 12.4
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT doubleshot"
+    ],
+    "description": "Keychron's SA-derived 'high profile', described as ergonomically optimized. Dished more than truly spherical, with moderate-high texture.",
+    "sources": [
+      "https://help-center.keychron.com/en-us/article/12707932580375-what-is-the-height-of-the-keycap-profile-used-for-the-keychron-keyboar",
+      "https://pacificdebates.substack.com/p/all-the-keycap-profiles-compared",
+      "https://www.keychron.com/products/double-shot-ksa-pbt-keycap-full-keycap-set"
+    ],
+    "confidence": "estimated",
+    "notes": "Heights only in a Keychron image chart that could not be fetched (rate-limited). Estimated as slightly below SA."
+  },
+  {
+    "id": "csa",
+    "name": "CSA / MSA",
+    "aliases": [
+      "CSA",
+      "MSA",
+      "Marshmallow (CSA)"
+    ],
+    "maker": "Chinese OEMs (e.g., Varmilo-adjacent, AliExpress vendors)",
+    "year": 2022,
+    "popularity": 3,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.8,
+    "rows": {
+      "R1": 12.0,
+      "R2": 10.3,
+      "R3": 9.6,
+      "R4": 10.4
+    },
+    "rowAngles": null,
+    "topWidth": 14.0,
+    "topDepth": 14.0,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT dye-sub"
+    ],
+    "description": "Marshmallow-like spherical sculpted profile with a large typing surface at OEM-tier height.",
+    "sources": [
+      "https://pacificdebates.substack.com/p/all-the-keycap-profiles-compared"
+    ],
+    "confidence": "estimated",
+    "notes": "Only qualitative data found ('OEM-tier height', 1.6mm walls)."
+  },
+  {
+    "id": "afsa",
+    "name": "AFSA (Chinese SA clone)",
+    "aliases": [
+      "'SA' (Domikey/Maxkey/budget ABS 'SA')",
+      "Maxkey SA"
+    ],
+    "maker": "Maxkey / Domikey / Chinese OEMs",
+    "year": 2017,
+    "popularity": 2,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 1.0,
+    "rows": {
+      "R1": 14.5,
+      "R2": 12.5,
+      "R3": 11.5,
+      "R4": 12.8
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "ABS doubleshot"
+    ],
+    "description": "Budget ABS doubleshot sets sold as 'SA'. Shorter than true SP SA, with sculpting closer to MT3. Very smooth.",
+    "sources": [
+      "https://pacificdebates.substack.com/p/all-the-keycap-profiles-compared"
+    ],
+    "confidence": "estimated",
+    "notes": "Heights estimated. Maxkey SA is closer to genuine SA than most clones."
+  },
+  {
+    "id": "xvx",
+    "name": "XVX",
+    "aliases": [
+      "XVX profile"
+    ],
+    "maker": "XVX (Xinvoxin)",
+    "year": 2022,
+    "popularity": 2,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.7,
+    "rows": {
+      "R1": 11.5,
+      "R2": 9.2,
+      "R3": 8.7,
+      "R4": 9.6
+    },
+    "rowAngles": null,
+    "topWidth": 13.5,
+    "topDepth": 13.5,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT dye-sub",
+      "PBT doubleshot"
+    ],
+    "description": "XVX's in-house profile, described as XDA-height with Cherry-like sculpt (or as close to Akko MDA). Large resting surface with a taller F row.",
+    "sources": [
+      "https://pacificdebates.substack.com/p/all-the-keycap-profiles-compared",
+      "https://www.xbitlabs.com/?p=23878",
+      "https://dygma.com/blogs/stories/choosing-keycaps"
+    ],
+    "confidence": "estimated",
+    "notes": "Sources disagree; heights modeled on MDA."
+  },
+  {
+    "id": "xvx-p",
+    "name": "XVX-P",
+    "aliases": [
+      "XVX low/OEM-like"
+    ],
+    "maker": "XVX",
+    "year": 2023,
+    "popularity": 3,
+    "sculpt": "sculpted",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.5,
+    "rows": {
+      "R1": 11.0,
+      "R2": 8.8,
+      "R3": 8.5,
+      "R4": 9.8
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT doubleshot"
+    ],
+    "description": "XVX's OEM-like cylindrical profile, shallower and with a less pronounced scoop than OEM.",
+    "sources": [
+      "https://pacificdebates.substack.com/p/all-the-keycap-profiles-compared"
+    ],
+    "confidence": "estimated",
+    "notes": "Qualitative only; heights estimated from OEM."
+  },
+  {
+    "id": "hsa",
+    "name": "HSA",
+    "aliases": [
+      "Hipro HSA"
+    ],
+    "maker": "Chinese OEMs (HSA 'high spherical angled')",
+    "year": 2022,
+    "popularity": 3,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 1.0,
+    "rows": {
+      "R1": 14.0,
+      "R2": 12.0,
+      "R3": 11.0,
+      "R4": 12.0
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT dye-sub"
+    ],
+    "description": "A high spherical sculpted profile from Chinese makers, positioned between KAT and SA.",
+    "sources": [],
+    "confidence": "estimated",
+    "notes": "LOW CONFIDENCE: no reliable source found for origin or dimensions."
+  },
+  {
+    "id": "sky",
+    "name": "SKY",
+    "aliases": [
+      "Keyreative SKY"
+    ],
+    "maker": "Keyreative",
+    "year": 2023,
+    "popularity": 3,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 1.0,
+    "rows": {
+      "R0": 13.5,
+      "R1": 12.0,
+      "R2": 10.5,
+      "R3": 9.5,
+      "R4": 10.8
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT dye-sub"
+    ],
+    "description": "A newer Keyreative spherical sculpted profile, positioned between KAT and MT3.",
+    "sources": [],
+    "confidence": "estimated",
+    "notes": "LOW CONFIDENCE: existence and specs not verified online in this pass."
+  },
+  {
+    "id": "oem",
+    "name": "OEM",
+    "aliases": [
+      "Standard",
+      "Costar/Filco OEM"
+    ],
+    "maker": "Various OEMs (Costar, Cherry-clone mold makers)",
+    "year": 1990,
+    "popularity": 1,
+    "sculpt": "sculpted",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R1": 11.9,
+      "R2": 9.0,
+      "R3": 8.9,
+      "R4": 10.5,
+      "R5": 10.7
+    },
+    "rowAngles": {
+      "R1": -8,
+      "R2": -2,
+      "R3": 3,
+      "R4": 9
+    },
+    "topWidth": 12.3,
+    "topDepth": 13.0,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "ABS doubleshot",
+      "PBT doubleshot",
+      "PBT dye-sub"
+    ],
+    "description": "The default profile on most prebuilt boards. Cylindrical sculpted like Cherry but about 2.5mm taller, with a slightly angled, flatter top.",
+    "sources": [
+      "https://keycaps.info/",
+      "https://help-center.keychron.com/en-us/article/12707932580375-what-is-the-height-of-the-keycap-profile-used-for-the-keychron-keyboar",
+      "https://keebsforall.com/blogs/mechanical-keyboards-101/keycap-profiles-explained-cherry-sa-oem-dsa",
+      "https://mechanicalkeyboard.net/keycap-profiles-explained/"
+    ],
+    "confidence": "community-measured",
+    "notes": "R2-R5 from keycaps.info silhouettes; R1 = 11.9mm widely quoted (Keychron). Akko's OEM chart reads lower (10.5/8.3/6.9/7.1), which may be one edge or Akko's own mold. Angles estimated."
+  },
+  {
+    "id": "tai-hao",
+    "name": "Tai-Hao OEM",
+    "aliases": [
+      "Tai-Hao"
+    ],
+    "maker": "Tai-Hao (Taiwan)",
+    "year": 2010,
+    "popularity": 3,
+    "sculpt": "sculpted",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R1": 14.9,
+      "R2": 12.0,
+      "R3": 11.5,
+      "R4": 12.8
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "ABS doubleshot",
+      "PBT doubleshot"
+    ],
+    "description": "Tai-Hao's tall OEM-like sculpted profile, noticeably higher than standard OEM.",
+    "sources": [
+      "https://mechanicalkeyboard.net/keycap-profiles-explained/",
+      "https://www.daskeyboard.com/blog/types-of-keycap-profiles/"
+    ],
+    "confidence": "estimated",
+    "notes": "14.88mm (top row) quoted by guides. Other rows estimated."
+  },
+  {
+    "id": "cubic",
+    "name": "Cubic",
+    "aliases": [
+      "Tai-Hao Cubic"
+    ],
+    "maker": "Tai-Hao (Taiwan)",
+    "year": null,
+    "popularity": 3,
+    "sculpt": "sculpted",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.5,
+    "rows": {
+      "R1": 11.9,
+      "R2": 9.0,
+      "R3": 8.9,
+      "R4": 10.5
+    },
+    "rowAngles": null,
+    "topWidth": 14.0,
+    "topDepth": 14.0,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "ABS doubleshot",
+      "PBT doubleshot"
+    ],
+    "description": "Tai-Hao's square-cornered take on OEM: OEM row heights with near-vertical, boxy sides and a larger, flatter top.",
+    "sources": [
+      "https://mechanicalkeyboards.com/collections/cubic-profile-keycaps",
+      "https://www.massdrop.com/buy/tai-hao-cubic-abs-bow-wob-keycap-set/reviews"
+    ],
+    "confidence": "estimated",
+    "notes": "LOW CONFIDENCE: no published per-row measurements found. A Drop review describes Cubic as having 'the same height as OEM, but with square-shaped keys', so rows copy the OEM entry. A retailer listing instead says Cubic caps 'typically have a consistent height across different rows'; sculpted is assumed here, matching the review. Top size, dish depth and stems are estimated from the boxy shape; year unknown."
+  },
+  {
+    "id": "leopold",
+    "name": "Leopold / Varmilo stock",
+    "aliases": [
+      "Leopold OEM",
+      "Varmilo OEM"
+    ],
+    "maker": "Leopold / Varmilo",
+    "year": 2010,
+    "popularity": 2,
+    "sculpt": "sculpted",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R1": 11.5,
+      "R2": 9.0,
+      "R3": 8.6,
+      "R4": 10.0
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT doubleshot (Leopold)",
+      "PBT dye-sub (Varmilo)"
+    ],
+    "description": "Thick PBT caps in a Cherry/OEM-in-between cylindrical profile. Leopold uses Cherry-style E/D/C/B rows.",
+    "sources": [
+      "https://deskthority.net/wiki/Keycap_profile"
+    ],
+    "confidence": "estimated",
+    "notes": "Leopold is closer to Cherry, Varmilo closer to OEM. Values estimated."
+  },
+  {
+    "id": "infinikey",
+    "name": "Infinikey",
+    "aliases": [],
+    "maker": "Infinikey (Taiwan)",
+    "year": 2017,
+    "popularity": 3,
+    "sculpt": "sculpted",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R1": 11.5,
+      "R2": 9.0,
+      "R3": 8.7,
+      "R4": 10.1
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "ABS doubleshot"
+    ],
+    "description": "Taiwanese ABS doubleshot sets in an OEM-like profile (older 'Infinikey' group buys).",
+    "sources": [],
+    "confidence": "estimated",
+    "notes": "LOW CONFIDENCE: dimensions estimated from OEM."
+  },
+  {
+    "id": "ibm-model-m",
+    "name": "IBM Model M",
+    "aliases": [
+      "Model M curved profile"
+    ],
+    "maker": "IBM / Lexmark / Unicomp",
+    "year": 1985,
+    "popularity": 2,
+    "sculpt": "uniform",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.8,
+    "rows": {
+      "R1": 12.5,
+      "R2": 12.5,
+      "R3": 12.5,
+      "R4": 12.5
+    },
+    "rowAngles": null,
+    "topWidth": 12.7,
+    "topDepth": 13.5,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "IBM buckling spring (Model M)"
+    ],
+    "materials": [
+      "PBT dye-sub",
+      "PBT (two-piece cap + cover)"
+    ],
+    "description": "'Curved' profile: the same keycap shape on every row, with sculpture coming from the curved barrel plate. Two-piece cap with a cylindrical dish.",
+    "sources": [
+      "https://deskthority.net/wiki/Keycap_profile"
+    ],
+    "confidence": "estimated",
+    "notes": "Deskthority classifies this as a 'curved' profile. Keycaps are row-agnostic, and row angles come from the plate. Height estimated."
+  },
+  {
+    "id": "ibm-model-f",
+    "name": "IBM Model F",
+    "aliases": [
+      "Model F curved profile",
+      "F122/XT/AT"
+    ],
+    "maker": "IBM (now also Model F Labs)",
+    "year": 1981,
+    "popularity": 3,
+    "sculpt": "uniform",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.8,
+    "rows": {
+      "R1": 12.5,
+      "R2": 12.5,
+      "R3": 12.5,
+      "R4": 12.5
+    },
+    "rowAngles": null,
+    "topWidth": 12.7,
+    "topDepth": 13.5,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "IBM capacitive buckling spring (Model F)"
+    ],
+    "materials": [
+      "PBT dye-sub"
+    ],
+    "description": "The origin of the 'curved' profile: one keycap shape for all rows on a curved plate. Cylindrical tops, two-piece caps.",
+    "sources": [
+      "https://deskthority.net/wiki/Keycap_profile"
+    ],
+    "confidence": "estimated",
+    "notes": "Height estimated."
+  },
+  {
+    "id": "ibm-beamspring",
+    "name": "IBM Beam Spring",
+    "aliases": [
+      "Beamspring",
+      "3277/3278 keycaps"
+    ],
+    "maker": "IBM",
+    "year": 1972,
+    "popularity": 3,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 1.8,
+    "rows": {
+      "R1": 17.0,
+      "R2": 15.0,
+      "R3": 14.0,
+      "R4": 15.0
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "IBM beam spring"
+    ],
+    "materials": [
+      "two-shot / dye-sub plastic (vintage)"
+    ],
+    "description": "Very tall, heavily sculpted terminal keycaps with deep dishes. MT3 was modeled on them.",
+    "sources": [
+      "https://deskthority.net/wiki/MT3_Profile"
+    ],
+    "confidence": "estimated",
+    "notes": "LOW CONFIDENCE: heights estimated (taller than MT3)."
+  },
+  {
+    "id": "alps-skcm-apple",
+    "name": "Apple / Alps SKCM sculpted",
+    "aliases": [
+      "Vintage Apple Macintosh profile",
+      "Apple Extended Keyboard"
+    ],
+    "maker": "Apple (Alps / Mitsumi switches)",
+    "year": 1986,
+    "popularity": 3,
+    "sculpt": "sculpted",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R1": 11.0,
+      "R2": 9.5,
+      "R3": 9.0,
+      "R4": 10.0
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "Alps SKCM/SKCL"
+    ],
+    "materials": [
+      "ABS doubleshot"
+    ],
+    "description": "Apple-specific contoured profile on Alps boards, as if the rows had been shifted one step down. Not compatible with other makers' row sets.",
+    "sources": [
+      "https://deskthority.net/wiki/Keycap_profile"
+    ],
+    "confidence": "estimated",
+    "notes": "Deskthority: 'almost as if the rows have been moved one step down'. Heights estimated."
+  },
+  {
+    "id": "alps-sculpted",
+    "name": "Alps generic sculpted",
+    "aliases": [
+      "Alps OEM",
+      "SKCM sculpted"
+    ],
+    "maker": "Alps Electric & OEMs",
+    "year": 1983,
+    "popularity": 3,
+    "sculpt": "sculpted",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R1": 11.0,
+      "R2": 9.0,
+      "R3": 8.5,
+      "R4": 9.5
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "Alps SKCM/SKCL"
+    ],
+    "materials": [
+      "ABS doubleshot",
+      "PBT dye-sub"
+    ],
+    "description": "Sculpted cylindrical caps found on Alps-switch boards (Dell AT101, Focus, etc.). OEM-like.",
+    "sources": [
+      "https://deskthority.net/wiki/Keycap_profile"
+    ],
+    "confidence": "estimated",
+    "notes": "Heights estimated."
+  },
+  {
+    "id": "topre-realforce",
+    "name": "Topre / Realforce",
+    "aliases": [
+      "Realforce profile"
+    ],
+    "maker": "Topre Corporation",
+    "year": 1996,
+    "popularity": 2,
+    "sculpt": "sculpted",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R1": 11.0,
+      "R2": 9.0,
+      "R3": 8.6,
+      "R4": 9.6
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "Topre"
+    ],
+    "materials": [
+      "PBT dye-sub",
+      "PBT laser-etched"
+    ],
+    "description": "Topre's cylindrical sculpted profile (rows E/D/C/B), roughly OEM height with a gentle sculpt.",
+    "sources": [
+      "https://deskthority.net/wiki/Keycap_profile",
+      "https://hhkeyboard.us/blog/keycap-profiles"
+    ],
+    "confidence": "estimated",
+    "notes": "Topre row letters E/D/C/B map to R1-R4. Heights estimated."
+  },
+  {
+    "id": "hhkb",
+    "name": "HHKB original",
+    "aliases": [
+      "Happy Hacking Keyboard profile"
+    ],
+    "maker": "PFU (Topre-made caps)",
+    "year": 1996,
+    "popularity": 2,
+    "sculpt": "sculpted",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R1": 12.5,
+      "R2": 10.0,
+      "R3": 9.0,
+      "R4": 10.0
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "Topre"
+    ],
+    "materials": [
+      "PBT dye-sub"
+    ],
+    "description": "Topre-made HHKB caps: step-sculpted rows with cylindrical tops. Slightly taller than Cherry with more row tilt than KAT; top row about KAT height.",
+    "sources": [
+      "https://green-keys.info/en/difference-between-the-kat-profile-adopted-by-hhkb-studio-keycaps-and-the-hhkb-original-profile/",
+      "https://hhkeyboard.us/blog/keycap-profiles"
+    ],
+    "confidence": "estimated",
+    "notes": "Only qualitative comparisons found. HHKB Studio switched to KAT profile."
+  },
+  {
+    "id": "stepped",
+    "name": "Stepped / Staircase",
+    "aliases": [
+      "Staircase profile"
+    ],
+    "maker": "Various (1970s-80s terminals; IBM Selectric Touch / Model M2)",
+    "year": 1975,
+    "popularity": 3,
+    "sculpt": "uniform",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.5,
+    "rows": {
+      "R1": 10.0,
+      "R2": 10.0,
+      "R3": 10.0,
+      "R4": 10.0
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "Various"
+    ],
+    "materials": [
+      "ABS"
+    ],
+    "description": "Flat-ish horizontal keytops on an angled keyboard, giving a staircase look. Common on 1970s-80s equipment.",
+    "sources": [
+      "https://deskthority.net/wiki/Keycap_profile"
+    ],
+    "confidence": "estimated",
+    "notes": "Category more than a single mold. Height estimated."
+  },
+  {
+    "id": "chiclet",
+    "name": "Chiclet / Laptop",
+    "aliases": [
+      "Island keys",
+      "Apple Magic Keyboard"
+    ],
+    "maker": "Sony / Apple / laptop OEMs",
+    "year": 2005,
+    "popularity": 2,
+    "sculpt": "uniform",
+    "dish": "flat",
+    "topShape": "rounded-square",
+    "dishDepth": 0.0,
+    "rows": {
+      "R1": 2.0,
+      "R2": 2.0,
+      "R3": 2.0,
+      "R4": 2.0
+    },
+    "rowAngles": {
+      "R1": 0,
+      "R2": 0,
+      "R3": 0,
+      "R4": 0
+    },
+    "topWidth": 15.4,
+    "topDepth": 15.4,
+    "bottomWidth": 15.6,
+    "bottomDepth": 15.6,
+    "lowProfile": true,
+    "stems": [
+      "Scissor"
+    ],
+    "materials": [
+      "ABS"
+    ],
+    "description": "Flat, very thin island-style caps on scissor switches.",
+    "sources": [
+      "https://deskthority.net/wiki/Keycap_profile",
+      "https://store.angrymiao.com/blogs/insider-stories/keycap-profiles-explained",
+      "https://keycaps.info/"
+    ],
+    "confidence": "community-measured",
+    "notes": "Angry Miao lists 2-5mm. keycaps.info draws Apple Magic caps at about 2mm."
+  },
+  {
+    "id": "mbk",
+    "name": "MBK",
+    "aliases": [
+      "FKcaps MBK",
+      "Matt3o MBK"
+    ],
+    "maker": "Matt3o (design) / FKcaps",
+    "year": 2020,
+    "popularity": 1,
+    "sculpt": "uniform",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.4,
+    "rows": {
+      "R1": 3.2,
+      "R2": 3.2,
+      "R3": 3.2,
+      "R4": 3.2
+    },
+    "rowAngles": {
+      "R1": 0,
+      "R2": 0,
+      "R3": 0,
+      "R4": 0
+    },
+    "topWidth": 13.8,
+    "topDepth": 13.0,
+    "bottomWidth": 17.5,
+    "bottomDepth": 16.5,
+    "lowProfile": true,
+    "stems": [
+      "Kailh Choc v1"
+    ],
+    "materials": [
+      "PBT"
+    ],
+    "description": "The standard enthusiast Choc v1 keycap: 17.5x16.5mm footprint for choc spacing, uniform with a shallow spherical scoop.",
+    "sources": [
+      "https://splitkb.com/collections/all/products/blank-mbk-choc-low-profile-keycaps",
+      "https://kbd.news/CFX-keycap-1553.html",
+      "https://mechanicalkeyboard.net/keycap-profiles-explained/",
+      "https://keycaps.info/"
+    ],
+    "confidence": "community-measured",
+    "notes": "Footprint is official (17.5x16.5). Height about 3.2mm per guides; keycaps.info silhouette about 2.8mm."
+  },
+  {
+    "id": "cfx",
+    "name": "CFX",
+    "aliases": [
+      "Chosfox CFX"
+    ],
+    "maker": "Chosfox",
+    "year": 2021,
+    "popularity": 2,
+    "sculpt": "uniform",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.4,
+    "rows": {
+      "R1": 3.2,
+      "R2": 3.2,
+      "R3": 3.2,
+      "R4": 3.2
+    },
+    "rowAngles": {
+      "R1": 0,
+      "R2": 0,
+      "R3": 0,
+      "R4": 0
+    },
+    "topWidth": 13.5,
+    "topDepth": 13.5,
+    "bottomWidth": 16.5,
+    "bottomDepth": 16.5,
+    "lowProfile": true,
+    "stems": [
+      "Kailh Choc v1"
+    ],
+    "materials": [
+      "PBT dye-sub"
+    ],
+    "description": "Chosfox's Choc keycap: square 16.5x16.5mm footprint (1mm narrower than MBK), about the same mounted height, with longer stems.",
+    "sources": [
+      "https://kbd.news/CFX-keycap-1553.html",
+      "https://shop.app/products/7372189040792/cfx-low-profile-keycaps"
+    ],
+    "confidence": "community-measured",
+    "notes": "Height assumed equal to MBK (the KBD review says it is 'basically the same height')."
+  },
+  {
+    "id": "ldsa",
+    "name": "LDSA",
+    "aliases": [
+      "Low DSA"
+    ],
+    "maker": "Hotkeys / Chinese makers via KBD.news",
+    "year": 2021,
+    "popularity": 2,
+    "sculpt": "uniform",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.7,
+    "rows": {
+      "R1": 3.5,
+      "R2": 3.5,
+      "R3": 3.5,
+      "R4": 3.5
+    },
+    "rowAngles": {
+      "R1": 0,
+      "R2": 0,
+      "R3": 0,
+      "R4": 0
+    },
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 17.5,
+    "bottomDepth": 16.5,
+    "lowProfile": true,
+    "stems": [
+      "Kailh Choc v1"
+    ],
+    "materials": [
+      "PBT"
+    ],
+    "description": "A low-profile DSA for Choc: same footprint and height as MBK with a deeper spherical dish.",
+    "sources": [
+      "https://kbd.news/LDSA-keycap-profile-1377.html"
+    ],
+    "confidence": "community-measured",
+    "notes": "Review: identical width/height to MBK, deeper dish. Height approximate."
+  },
+  {
+    "id": "kailh-choc-stock",
+    "name": "Kailh Choc stock (FK / 1350)",
+    "aliases": [
+      "Kailh low profile keycaps",
+      "CFK/FK"
+    ],
+    "maker": "Kailh",
+    "year": 2018,
+    "popularity": 2,
+    "sculpt": "uniform",
+    "dish": "flat",
+    "topShape": "rounded-square",
+    "dishDepth": 0.2,
+    "rows": {
+      "R1": 3.0,
+      "R2": 3.0,
+      "R3": 3.0,
+      "R4": 3.0
+    },
+    "rowAngles": {
+      "R1": 0,
+      "R2": 0,
+      "R3": 0,
+      "R4": 0
+    },
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 17.5,
+    "bottomDepth": 16.5,
+    "lowProfile": true,
+    "stems": [
+      "Kailh Choc v1"
+    ],
+    "materials": [
+      "ABS",
+      "POM"
+    ],
+    "description": "Kailh's original flat low-profile Choc caps, nearly flat and laptop-like.",
+    "sources": [
+      "https://blog.keeb.io/low-profile-keycap-options-what-works-with-what/"
+    ],
+    "confidence": "estimated",
+    "notes": "Height estimated."
+  },
+  {
+    "id": "mcc",
+    "name": "MCC (MoErgo)",
+    "aliases": [
+      "MoErgo MCC"
+    ],
+    "maker": "MoErgo (Glove80)",
+    "year": 2023,
+    "popularity": 3,
+    "sculpt": "uniform",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.5,
+    "rows": {
+      "R1": 3.5,
+      "R2": 3.5,
+      "R3": 3.5,
+      "R4": 3.5
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 17.5,
+    "bottomDepth": 16.5,
+    "lowProfile": true,
+    "stems": [
+      "Kailh Choc v1"
+    ],
+    "materials": [
+      "PBT dye-sub"
+    ],
+    "description": "MoErgo's Choc keycaps for the Glove80, with a cylindrical dish for ergonomic boards.",
+    "sources": [
+      "https://www.moergo.com/collections/moergo-keycaps-collection/mcc-keycaps.oembed"
+    ],
+    "confidence": "estimated",
+    "notes": "Height estimated."
+  },
+  {
+    "id": "lsa",
+    "name": "Keychron LSA",
+    "aliases": [
+      "LSA (Low Spherical Angle)"
+    ],
+    "maker": "Keychron",
+    "year": 2023,
+    "popularity": 2,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.5,
+    "rows": {
+      "R1": 6.5,
+      "R2": 5.6,
+      "R3": 5.4,
+      "R4": 5.8
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": true,
+    "stems": [
+      "MX (low-profile Gateron LP / Keychron LP)"
+    ],
+    "materials": [
+      "PBT doubleshot"
+    ],
+    "description": "Keychron's low-profile spherical sculpted caps for its low-profile K Pro/K Max boards.",
+    "sources": [
+      "https://help-center.keychron.com/en-us/article/12707932580375-what-is-the-height-of-the-keycap-profile-used-for-the-keychron-keyboar"
+    ],
+    "confidence": "estimated",
+    "notes": "No numeric data published in text. Estimated."
+  },
+  {
+    "id": "keychron-lp-oem",
+    "name": "Keychron low-profile OEM",
+    "aliases": [
+      "Keychron LP ABS"
+    ],
+    "maker": "Keychron",
+    "year": 2020,
+    "popularity": 2,
+    "sculpt": "uniform",
+    "dish": "flat",
+    "topShape": "rounded-square",
+    "dishDepth": 0.2,
+    "rows": {
+      "R1": 4.5,
+      "R2": 4.5,
+      "R3": 4.5,
+      "R4": 4.5
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": true,
+    "stems": [
+      "Gateron low profile (MX-style)"
+    ],
+    "materials": [
+      "ABS"
+    ],
+    "description": "Flat, laptop-like caps on early Keychron K-series low-profile boards.",
+    "sources": [
+      "https://help-center.keychron.com/en-us/article/12707932580375-what-is-the-height-of-the-keycap-profile-used-for-the-keychron-keyboar"
+    ],
+    "confidence": "estimated",
+    "notes": "Estimated."
+  },
+  {
+    "id": "nuphy-nsa",
+    "name": "NuPhy nSA",
+    "aliases": [
+      "nSA"
+    ],
+    "maker": "NuPhy",
+    "year": 2022,
+    "popularity": 2,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.4,
+    "rows": {
+      "R1": 5.0,
+      "R2": 4.6,
+      "R3": 4.5,
+      "R4": 4.8
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": true,
+    "stems": [
+      "Gateron low profile 2.0 / NuPhy LP (MX-style)"
+    ],
+    "materials": [
+      "PBT dye-sub"
+    ],
+    "description": "NuPhy's low-profile spherical-angled caps for Air/Halo/Nos series. Mildly sculpted, nearly flat.",
+    "sources": [
+      "https://nuphy.com/collections/all/products/nuphy-kick75",
+      "https://www.rtings.com/keyboard/reviews/nuphy/air75-v3",
+      "https://www.tomsguide.com/uk/computing/peripherals/nuphy-nos75-review"
+    ],
+    "confidence": "estimated",
+    "notes": "No official mm found. Estimated."
+  },
+  {
+    "id": "nuphy-msa",
+    "name": "NuPhy mSA",
+    "aliases": [
+      "mSA"
+    ],
+    "maker": "NuPhy",
+    "year": 2023,
+    "popularity": 3,
+    "sculpt": "sculpted",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.6,
+    "rows": {
+      "R1": 10.5,
+      "R2": 9.0,
+      "R3": 8.6,
+      "R4": 9.4
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": false,
+    "stems": [
+      "MX"
+    ],
+    "materials": [
+      "PBT dye-sub"
+    ],
+    "description": "NuPhy's spherical profile for full-height MX boards (Halo, Kick75 high), with larger key surfaces.",
+    "sources": [
+      "https://nuphy.com/collections/all/products/nuphy-kick75",
+      "https://www.tomsguide.com/uk/computing/peripherals/nuphy-nos75-review"
+    ],
+    "confidence": "estimated",
+    "notes": "Estimated."
+  },
+  {
+    "id": "lofree-flow",
+    "name": "Lofree low profile",
+    "aliases": [
+      "Lofree Flow keycaps"
+    ],
+    "maker": "Lofree",
+    "year": 2023,
+    "popularity": 3,
+    "sculpt": "uniform",
+    "dish": "spherical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.3,
+    "rows": {
+      "R1": 4.0,
+      "R2": 4.0,
+      "R3": 4.0,
+      "R4": 4.0
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": true,
+    "stems": [
+      "Kailh Choc v2 / Lofree ghost (MX-cross)"
+    ],
+    "materials": [
+      "PBT dye-sub"
+    ],
+    "description": "Lofree Flow's low, mildly dished uniform caps.",
+    "sources": [],
+    "confidence": "estimated",
+    "notes": "LOW CONFIDENCE: estimated."
+  },
+  {
+    "id": "cherry-ulp",
+    "name": "Cherry MX Ultra Low Profile",
+    "aliases": [
+      "MX ULP"
+    ],
+    "maker": "Cherry",
+    "year": 2019,
+    "popularity": 3,
+    "sculpt": "uniform",
+    "dish": "flat",
+    "topShape": "rounded-square",
+    "dishDepth": 0.0,
+    "rows": {
+      "R1": 1.5,
+      "R2": 1.5,
+      "R3": 1.5,
+      "R4": 1.5
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": true,
+    "stems": [
+      "Cherry MX ULP"
+    ],
+    "materials": [
+      "ABS",
+      "PBT"
+    ],
+    "description": "Laptop-thin caps for Cherry's ultra-low-profile (3.5mm total) switch.",
+    "sources": [],
+    "confidence": "estimated",
+    "notes": "Estimated; the total switch+cap stack is about 3.5mm."
+  },
+  {
+    "id": "cherry-lp",
+    "name": "Cherry MX Low Profile caps",
+    "aliases": [
+      "MX LP"
+    ],
+    "maker": "Cherry",
+    "year": 2018,
+    "popularity": 3,
+    "sculpt": "uniform",
+    "dish": "cylindrical",
+    "topShape": "rounded-square",
+    "dishDepth": 0.3,
+    "rows": {
+      "R1": 4.0,
+      "R2": 4.0,
+      "R3": 4.0,
+      "R4": 4.0
+    },
+    "rowAngles": null,
+    "topWidth": null,
+    "topDepth": null,
+    "bottomWidth": 18.2,
+    "bottomDepth": 18.2,
+    "lowProfile": true,
+    "stems": [
+      "Cherry MX Low Profile"
+    ],
+    "materials": [
+      "ABS"
+    ],
+    "description": "Stock flat-ish caps for Cherry MX Low Profile switches.",
+    "sources": [
+      "https://botmonster.com/hardware/low-profile-mechanical-switches-kailh-cherry-gateron/"
+    ],
+    "confidence": "estimated",
+    "notes": "Estimated."
+  }
+]

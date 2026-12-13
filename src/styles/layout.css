@@ -1,0 +1,244 @@
+.band {
+  background: var(--band);
+  color: var(--bandink);
+  padding: clamp(22px, 3.2vw, 44px) max(4vw, 16px) clamp(18px, 2.4vw, 30px);
+}
+.band .in {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 40px;
+  align-items: end;
+  justify-content: space-between;
+}
+.band p {
+  margin: 10px 0 0;
+  max-width: 62ch;
+  font-size: 17px;
+  opacity: 0.92;
+}
+.band .stat {
+  display: flex;
+  gap: 28px;
+}
+.band .stat b {
+  display: block;
+  font:
+    700 40px/1 'Barlow Semi Condensed',
+    sans-serif;
+}
+.band .stat span {
+  font-size: 14px;
+  opacity: 0.85;
+}
+nav.sec {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+nav.sec .in {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 max(4vw, 16px);
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+nav.sec a {
+  flex: none;
+  text-decoration: none;
+  padding: 14px 12px;
+  font-weight: 600;
+  color: var(--mute);
+  border-bottom: 3px solid transparent;
+}
+nav.sec a:hover,
+nav.sec a.on {
+  color: var(--ink);
+  border-color: var(--acc);
+}
+.app {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px max(4vw, 16px) 60px;
+  display: grid;
+  grid-template-columns: 310px minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+aside {
+  position: sticky;
+  top: 64px;
+  max-height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+  border-radius: 14px;
+  padding: 14px;
+}
+.search {
+  position: relative;
+}
+.search input {
+  width: 100%;
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  padding: 0 12px 0 38px;
+  font-size: 16px;
+}
+.search svg {
+  position: absolute;
+  left: 12px;
+  top: 13px;
+  width: 18px;
+  height: 18px;
+  stroke: var(--mute);
+  fill: none;
+  stroke-width: 2;
+}
+.fl {
+  margin-top: 10px;
+}
+.fl .lab {
+  font-size: 13px;
+  color: var(--mute);
+  margin: 0 0 4px;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.chip {
+  border: 1px solid var(--line);
+  background: var(--bg);
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 14px;
+  cursor: pointer;
+  min-height: 34px;
+}
+.chip[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}
+.acts {
+  display: flex;
+  gap: 6px;
+  margin: 12px 0 8px;
+  flex-wrap: wrap;
+}
+.btn {
+  border: 1px solid var(--line);
+  background: var(--bg);
+  border-radius: 9px;
+  padding: 7px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 38px;
+}
+.btn:hover {
+  border-color: var(--ink);
+}
+.btn.pri {
+  background: var(--band);
+  color: #fff;
+  border-color: var(--band);
+}
+.cnt {
+  font-size: 13px;
+  color: var(--mute);
+  margin: 2px 0 6px;
+}
+ul.list {
+  list-style: none;
+  margin: 0 -6px;
+  padding: 0;
+  overflow-y: auto;
+  flex: 1;
+  min-height: 120px;
+}
+ul.list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 6px;
+  border-radius: 9px;
+}
+ul.list li:hover,
+ul.list li.hl {
+  background: var(--panel2);
+}
+ul.list label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  cursor: pointer;
+  min-height: 40px;
+}
+ul.list input {
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  flex: none;
+  border-radius: 6px;
+  border: 2px solid var(--mute);
+  display: grid;
+  place-items: center;
+  margin: 0;
+  cursor: pointer;
+  background: var(--bg);
+}
+ul.list input:checked {
+  background: var(--c, var(--s0));
+  border-color: var(--c, var(--s0));
+}
+ul.list input:checked::after {
+  content: '';
+  width: 6px;
+  height: 11px;
+  border: solid #fff;
+  border-width: 0 2.5px 2.5px 0;
+  transform: translateY(-1px) rotate(45deg);
+}
+.nm {
+  font-weight: 600;
+  line-height: 1.2;
+}
+.nm small {
+  display: block;
+  font-weight: 400;
+  font-size: 13px;
+  color: var(--mute);
+}
+.info {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 0;
+  background: transparent;
+  color: var(--mute);
+  cursor: pointer;
+  font:
+    600 15px/1 Barlow,
+    sans-serif;
+}
+.info:hover {
+  background: var(--bg);
+  color: var(--ink);
+}
+.star {
+  color: var(--acc);
+  font-size: 12px;
+  margin-left: 4px;
+}

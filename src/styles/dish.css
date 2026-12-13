@@ -1,0 +1,40 @@
+/* dish */
+.dish canvas {
+  display: block;
+  width: 100%;
+  max-width: 200px;
+  aspect-ratio: 1;
+  margin: 6px auto 2px;
+}
+.dish .sec {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--mute);
+  text-align: center;
+}
+.dish .sec svg {
+  display: block;
+  width: 100%;
+  height: 46px;
+}
+.dish .cap {
+  font-size: 14px;
+  margin: 6px 0 2px;
+}
+.dish .cap b {
+  font-weight: 600;
+}
+.key3 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  font-size: 14px;
+  color: var(--mute);
+  margin-top: 10px;
+}
+.key3 b {
+  color: var(--ink);
+  font-weight: 600;
+}

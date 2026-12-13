@@ -1,0 +1,123 @@
+main {
+  display: grid;
+  gap: 56px;
+}
+section header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+section header p {
+  margin: 6px 0 0;
+  color: var(--mute);
+  max-width: 70ch;
+}
+.seg {
+  display: inline-flex;
+  background: var(--panel);
+  border-radius: 10px;
+  padding: 3px;
+}
+.seg button {
+  border: 0;
+  background: transparent;
+  padding: 7px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  min-height: 38px;
+  color: var(--mute);
+}
+.seg button[aria-pressed='true'] {
+  background: var(--bg);
+  color: var(--ink);
+  box-shadow: 0 1px 2px #0002;
+}
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.empty {
+  padding: 40px;
+  text-align: center;
+  color: var(--mute);
+  background: var(--panel);
+  border-radius: 14px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 14px;
+}
+.grid.dishg {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+}
+.grid.wide {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr));
+}
+.card {
+  background: var(--panel);
+  border-radius: 14px;
+  padding: 12px 14px 10px;
+  position: relative;
+}
+.card .t {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: space-between;
+}
+.card .t h3 {
+  cursor: pointer;
+}
+.card .t span {
+  font-size: 13px;
+  color: var(--mute);
+  text-align: right;
+}
+.card.hl {
+  outline: 2px solid var(--ink);
+}
+.sw {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background: var(--c, var(--s0));
+  flex: none;
+}
+svg text {
+  font-family: Barlow, sans-serif;
+}
+.side svg {
+  display: block;
+  width: 100%;
+}
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin: 0 0 8px;
+  font-size: 14px;
+}
+.legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: default;
+}
+.ovl {
+  background: var(--panel);
+  border-radius: 14px;
+  padding: 14px;
+}
+.note {
+  font-size: 13px;
+  color: var(--mute);
+  margin: 8px 0 0;
+}

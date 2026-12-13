@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keycap profile comparison</title>
+<meta name="claude:search" content="An interactive comparison of mechanical keyboard keycap profiles such as Cherry, OEM, SA, DSA, XDA, MT3, KAT and low-profile caps. Pick profiles from a searchable list and compare their row heights and sculpt in side-view silhouettes, a height chart, top-down dish maps that show cylindrical, spherical, flat or saddle concavity, a rotatable 3D model and a sortable spec table. Like a keycap profile chart or size guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="band"><div class="in">
+  <div><h1>Keycap profile comparison</h1>
+  <p>Row heights, sculpt and dish shape for keycap profiles, drawn to scale in millimetres. Tick profiles in the list to compare them.</p></div>
+  <div class="stat"><div><b id="stSel">0</b><span>selected</span></div><div><b id="stAll">0</b><span>profiles in the set</span></div></div>
+</div></div>
+<nav class="sec" aria-label="Sections"><div class="in">
+  <a href="#side">Side view</a><a href="#heights">Row heights</a><a href="#dish">Dish &amp; top</a><a href="#model">3D</a><a href="#specs">Specs</a>
+</div></nav>
+<div class="app">
+<aside aria-label="Profiles">
+  <div class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+  <input id="q" type="search" placeholder="Search profiles, makers…" autocomplete="off" aria-label="Search profiles"></div>
+  <div class="fl"><p class="lab">Popularity</p><div class="chips" id="fPop"></div></div>
+  <div class="fl"><p class="lab">Sculpt</p><div class="chips" id="fSculpt"></div></div>
+  <div class="fl"><p class="lab">Dish</p><div class="chips" id="fDish"></div></div>
+  <div class="fl"><p class="lab">Height</p><div class="chips" id="fHt"></div></div>
+  <div class="acts">
+    <button class="btn pri" id="bPop" type="button">Popular set</button>
+    <button class="btn" id="bAll" type="button">Select listed</button>
+    <button class="btn" id="bNone" type="button">Clear</button>
+    <button class="btn" id="bUndo" type="button" disabled>Undo</button>
+  </div>
+  <p class="cnt" id="cnt"></p>
+  <ul class="list" id="list"></ul>
+</aside>
+<main>
+  <section id="side">
+    <header><div><h2>Side view by row</h2><p>A cross-section of each row's keycap, cut front to back through the middle, with the back of the board on the left and you on the right. Cylindrical dishes such as Cherry and OEM curve only from side to side, so their cut is straight; spherical and saddle dishes show a curve. Numbers are height to the highest point of the top.</p></div>
+    <div class="tools"><div class="seg" role="group" aria-label="Rows shown"><button type="button" id="x4" aria-pressed="true">Rows 1–4</button><button type="button" id="x6" aria-pressed="false">Add F and space rows</button></div><div class="seg" role="group" aria-label="Side view layout"><button type="button" id="mGrid" aria-pressed="true">Separate</button><button type="button" id="mOver" aria-pressed="false">Overlay</button></div></div></header>
+    <div id="sideOut"></div>
+  </section>
+  <section id="heights">
+    <header><div><h2>Row heights</h2><p>Height of each row's keycap from its base. Numbered dots are rows 1 (number row) to 4 (bottom); 0 is a separate function row and 5 a separate space-bar row, where the profile has them.</p></div>
+    <div class="seg" role="group" aria-label="Sort heights"><button type="button" id="hR3" aria-pressed="true">Sort by home row</button><button type="button" id="hMax" aria-pressed="false">Tallest row</button><button type="button" id="hSpread" aria-pressed="false">Sculpt range</button></div></header>
+    <div id="htOut"></div>
+  </section>
+  <section id="dish">
+    <header><div><h2>Dish and top shape</h2><p>Top-down shading of each top surface, with contour lines every 0.1 mm. Underneath, cuts through the centre left to right and front to back, depth exaggerated four times.</p></div></header>
+    <div id="dishOut"></div>
+  </section>
+  <section id="model">
+    <header><div><h2>3D model</h2><p>Rows 1–4 of each selected profile, built from the numbers below. Drag to orbit, scroll or pinch to zoom.</p></div>
+    <div class="seg" role="group" aria-label="3D rows"><button type="button" id="r3All" aria-pressed="true">All rows</button><button type="button" id="r3Home" aria-pressed="false">Home row</button></div></header>
+    <div class="v3" id="v3"><div class="msg" id="v3msg">Loading the 3D viewer…</div><span class="hint">Drag to orbit</span></div>
+  </section>
+  <section id="specs">
+    <header><div><h2>Specifications</h2><p>All profiles in the set; selected ones first. Click a column to sort, a name for details and sources.</p></div>
+    <div class="seg" role="group" aria-label="Table rows"><button type="button" id="tSel" aria-pressed="true">Selected</button><button type="button" id="tAll" aria-pressed="false">All</button></div></header>
+    <div class="scroll"><table class="stack" id="tbl"></table></div>
+    <p class="note">Heights are total height in mm from the bottom of the cap to the top rim, rows numbered top to bottom (R1 number row, R4 bottom row). Angles are top-surface tilt, positive tilted toward you. Data marked estimated comes from photos or comparisons rather than measurement; values the source did not give are drawn from typical defaults and flagged in each profile's details.</p>
+  </section>
+</main>
+</div>
+<footer id="foot"></footer>
+<div id="tip" role="tooltip"></div>
+<dialog id="dlg"></dialog>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
